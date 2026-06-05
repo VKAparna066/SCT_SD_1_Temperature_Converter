@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TempShift — Temperature Converter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <header>
+    <div class="logo">TEMP<span>SHIFT</span></div>
+    <p class="tagline">Celsius · Fahrenheit · Kelvin</p>
+  </header>
+
+  <main>
+    <section class="converter-card">
+      <div class="card-label">TASK 01 — TEMPERATURE CONVERTER</div>
+
+      <div class="input-group">
+        <label for="inputValue">Enter Temperature</label>
+        <span class="hint">Please enter the value</span>
+        <div class="input-row">
+          <input type="number" id="inputValue" placeholder="0.00" step="any" />
+          <div class="unit-selector">
+            <button class="unit-btn active" data-unit="C">°C</button>
+            <button class="unit-btn" data-unit="F">°F</button>
+            <button class="unit-btn" data-unit="K">K</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="arrow-divider">
+        <div class="arrow-line"></div>
+        <span class="arrow-icon">▼</span>
+        <div class="arrow-line"></div>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-card" id="res-C">
+          <div class="res-unit">°C</div>
+          <div class="res-label">Celsius</div>
+          <div class="res-value" id="val-C">—</div>
+          <button class="copy-btn" data-target="val-C">COPY</button>
+        </div>
+        <div class="result-card" id="res-F">
+          <div class="res-unit">°F</div>
+          <div class="res-label">Fahrenheit</div>
+          <div class="res-value" id="val-F">—</div>
+          <button class="copy-btn" data-target="val-F">COPY</button>
+        </div>
+        <div class="result-card" id="res-K">
+          <div class="res-unit">K</div>
+          <div class="res-label">Kelvin</div>
+          <div class="res-value" id="val-K">—</div>
+          <button class="copy-btn" data-target="val-K">COPY</button>
+        </div>
+      </div>
+
+      <div class="reference-bar">
+        <span class="ref-item" data-c="0">🧊 Freezing: 0°C</span>
+        <span class="ref-item" data-c="100">♨️ Boiling: 100°C</span>
+        <span class="ref-item" data-c="37">🧬 Body: 37°C</span>
+        <span class="ref-item" data-c="-273.15">⚛️ Abs. Zero: −273.15°C</span>
+      </div>
+    </section>
+
+    <section class="formula-section">
+      <div class="formula-title">CONVERSION FORMULAS</div>
+      <div class="formula-grid">
+        <div class="formula-item">
+          <div class="f-from">°C → °F</div>
+          <div class="f-eq">(C × 9/5) + 32</div>
+        </div>
+        <div class="formula-item">
+          <div class="f-from">°F → °C</div>
+          <div class="f-eq">(F − 32) × 5/9</div>
+        </div>
+        <div class="formula-item">
+          <div class="f-from">°C → K</div>
+          <div class="f-eq">C + 273.15</div>
+        </div>
+        <div class="formula-item">
+          <div class="f-from">K → °C</div>
+          <div class="f-eq">K − 273.15</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Task 01 — Software Development</span>
+  </footer>
+
+  <div class="toast" id="toast">Copied!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
